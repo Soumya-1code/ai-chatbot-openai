@@ -19,3 +19,4 @@ It runs in your terminal and responds to user input like a real assistant.
 ```bash
 git clone https://github.com/Soumya-1code/ai-chatbot-openai.git
 cd ai-chatbot-openai
+live demo link: https://soumya-1code.github.io/ai-chatbot-openai/
